@@ -1,5 +1,8 @@
 # Getting Started with Create React App
 
+npm install react-router-dom@5.3.4
+npm install react-loader-spinner@4.0.0
+
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
 ## Available Scripts

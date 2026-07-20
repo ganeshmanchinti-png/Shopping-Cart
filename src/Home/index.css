@@ -1,0 +1,51 @@
+.home-container{
+    height: 100vh;
+    background-color: black;
+    
+}
+.home-heading{
+    font-size: 2rem;
+    text-align: center;
+    margin-top: 2rem;
+    color:blue
+}
+.home-description{
+    font-size: 1.2rem;
+    text-align: center;
+    margin-top: 1rem;
+    color:aliceblue
+}
+.shop-now-button{
+    display: block;
+    margin: 2rem auto;
+    padding: 1rem 2rem;
+    font-size: 1.2rem;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 0.5rem;
+    cursor: pointer;
+}
+.home-logo{
+    height: 40px;
+    width: 120px;
+}
+.home-desktop-img{
+    height:400px;
+    width:400px;  
+}
+.home-content-container{
+    display: flex;
+    flex-direction: row;
+     justify-content: space-around;
+    align-items: center;
+   
+    margin-top: 2rem;
+}
+.home-text-container{
+    margin: 15px;
+    width:400px;
+}
+.i{
+    text-decoration: none;
+}

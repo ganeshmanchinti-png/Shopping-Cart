@@ -1,0 +1,19 @@
+
+.summary-heading{
+    font-size:20px;
+    color:white;
+}
+.summary-para{
+    font-size:18px;
+    color:white;
+}
+.button-summary{
+    height: 40px;
+    width: 120px;
+    background-color: blue;
+    outline: none;
+    border-width: 0px;
+    border-radius: 15px;
+    color:white;
+    cursor: pointer;
+}

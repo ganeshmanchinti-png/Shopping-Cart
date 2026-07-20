@@ -1,0 +1,18 @@
+.wave{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    width:60vw;
+    padding:30px;
+}
+
+.all-products-section {
+  display: flex;
+  width: 100%;
+  padding: 20px;
+}
+.names{
+  font-size:18px;
+   text-align: center;
+  color:aliceblue;
+}

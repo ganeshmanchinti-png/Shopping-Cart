@@ -1,0 +1,170 @@
+.product-details-success-view {
+  padding: 40px;
+  font-family: Roboto;
+}
+
+.product-details-container {
+  display: flex;
+  gap: 40px;
+  margin-bottom: 40px;
+}
+
+.product-image {
+  width: 420px;
+  height: 500px;
+  border-radius: 16px;
+  object-fit: cover;
+}
+
+.product {
+  flex: 1;
+}
+
+.product-name {
+  font-size: 32px;
+  color: white;
+  margin-bottom: 16px;
+}
+
+.price-details {
+  font-size: 28px;
+  font-weight: 600;
+  color: white;
+  margin-bottom: 16px;
+}
+
+.rating-and-reviews-count {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.rating-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #3b82f6;
+  border-radius: 6px;
+  padding: 4px 10px;
+  margin-right: 16px;
+}
+
+.rating {
+  color: #ffffff;
+  font-size: 14px;
+  margin: 0;
+}
+
+.star {
+  width: 16px;
+  margin-left: 4px;
+}
+
+.reviews-count {
+  color: white;
+  font-size: 16px;
+}
+
+.product-description {
+  color: white;
+  line-height: 1.7;
+  font-size: 16px;
+}
+
+.label-value-container {
+  display: flex;
+  margin-top: 12px;
+}
+
+.label {
+  font-weight: 600;
+  color: white;
+  margin-right: 8px;
+}
+
+.value {
+  color: white;
+}
+
+.horizontal-line {
+  border: 1px solid #d7dfe9;
+  margin: 24px 0;
+}
+
+.quantity-container {
+  display: flex;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.quantity-controller-button {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+.quantity-controller-icon {
+  font-size: 24px;
+  color: white;
+}
+
+.quantity {
+  margin: 0 16px;
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.button {
+  background-color: #3b82f6;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 20px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.add-to-cart-btn {
+  margin-top: 10px;
+}
+
+.similar-products-heading {
+  font-size: 28px;
+  color: white;
+  margin-bottom: 24px;
+}
+
+.similar-products-list {
+  display: flex;
+  flex-wrap: wrap;
+  list-style-type: none;
+  padding-left: 0;
+  gap: 24px;
+}
+
+.products-details-loader-container,
+.product-details-error-view-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 70vh;
+}
+
+.error-view-image {
+  width: 320px;
+}
+
+.product-not-found-heading {
+  font-size: 28px;
+  color: white;
+  margin-top: 24px;
+} 
+
+.product-details-success-view{
+    background-color: black;
+}
+.quantity{
+  font-size:18px;
+  color:white;
+}

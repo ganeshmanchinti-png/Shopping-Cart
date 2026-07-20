@@ -1,0 +1,51 @@
+.some {
+  color: white;
+  font-size: 28px;
+  font-family: Roboto;
+  font-weight: 600;
+  margin: 0;
+}
+
+.seleting {
+  width: 180px;
+  height: 38px;
+  border: 1px solid #d7dfe9;
+  border-radius: 6px;
+  padding: 8px 12px;
+  font-size: 14px;
+  font-family: Roboto;
+  color: #475569;
+  background-color: #ffffff;
+  outline: none;
+  cursor: pointer;
+}
+
+.optionname {
+  font-size: 14px;
+  font-family: Roboto;
+  color: #1e293b;
+}
+
+.products-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+  width: 70%;
+}
+.sort-container {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.sort-icon {
+  color: white;
+  font-size: 24px;
+  margin: 15px;
+
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+}
