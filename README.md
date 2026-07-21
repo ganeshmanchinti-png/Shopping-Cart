@@ -4,12 +4,11 @@ A responsive Shopping Cart application built with React.js.
 
 ## 🚀 Live Demo
 
-https://shopping-cart-ganesh.netlify.app/
+👉 **[Shopping Cart Live Demo](https://shopping-cart-ganesh.netlify.app/)**
 
 ## 📂 GitHub Repository
 
-https://github.com/ganeshmanchinti-png/Shopping-Cart
-
+[Shopping Cart GitHub Repository](https://github.com/ganeshmanchinti-png/Shopping-Cart)
 ## ✨ Features
 
 - User Login Authentication
