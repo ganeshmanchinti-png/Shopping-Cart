@@ -126,7 +126,6 @@ class ProductItemDetails extends Component {
             rating,
             title,
             totalReviews,
-            id,
           } = productData;
 
           return (

@@ -5,7 +5,7 @@ const FiltersGroup = (props) => {
   const {
     onSearchInput,
     eachSearch,
-    clearSearch,
+
     onSearch,
     categoryOptions,
     eachCategory,
