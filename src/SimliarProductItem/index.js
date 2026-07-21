@@ -1,8 +1,8 @@
-import './index.css'
+import "./index.css";
 
-const SimliarProductItem = props => {
-  const {productDetails} = props
-  const {title, brand, imageUrl, rating, price} = productDetails
+const SimliarProductItem = (props) => {
+  const { productDetails } = props;
+  const { title, brand, imageUrl, rating, price } = productDetails;
 
   return (
     <li className="similar-product-item">
@@ -25,7 +25,7 @@ const SimliarProductItem = props => {
         </div>
       </div>
     </li>
-  )
-}
+  );
+};
 
-export default SimliarProductItem
+export default SimliarProductItem;
